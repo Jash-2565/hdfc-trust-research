@@ -72,7 +72,7 @@ img{display:block;max-width:100%}
 
 /* takeaway in the serif, like the mid-sem field-visit slide */
 .take{font:400 italic 34px/1.25 var(--serif);color:var(--blue);text-wrap:pretty}
-.take::before{content:"— "}
+.take::before{content:"";display:inline-block;width:.6em;height:2px;background:currentColor;vertical-align:.3em;margin-right:.35em}
 .take.sm{font-size:28px}
 .take.lg{font-size:44px}
 .take.r{color:var(--red-d)}
