@@ -13,8 +13,7 @@
   slides.forEach((sl, i) => {
     if (sl.hasAttribute('data-nofoot')) return;
     sl.insertAdjacentHTML('beforeend',
-      `<div class="foot"><div class="l"><span>${String(i + 1).padStart(2, '0')}</span><span>${sl.dataset.tag || ''}</span></div>
-       <div class="r"><span>Banking on Trust · HDFC Bank · Semester 1 research</span><span class="mark" aria-hidden="true"></span></div></div>`);
+      `<div class="foot"><span>Banking on Trust · FLAME University × HDFC Bank</span><span>${String(i + 1).padStart(2, '0')}</span></div>`);
   });
 
   /* ---------- headline word reveal (keeps inline markup) ---------- */
@@ -88,7 +87,7 @@
 
   function renderNotes() {
     const sl = slides[cur], nx = slides[cur + 1];
-    const head = `${String(cur + 1).padStart(2, '0')} / ${N} · ${sl.dataset.sec || ''}`;
+    const head = `${String(cur + 1).padStart(2, '0')} / ${N} · ${sl.dataset.tag || ''}`;
     panel.innerHTML = `<div class="np-h">${head}</div><div class="np-b">${notesOf(sl) || '<p><em>No notes for this slide.</em></p>'}</div>`;
     if (pres && !pres.closed) {
       const d = pres.document;
